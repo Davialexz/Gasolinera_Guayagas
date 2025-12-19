@@ -1,0 +1,9 @@
+﻿namespace Gasolinera_Guayagas.Models
+{
+    public class MetodoPago
+    {
+        public int MetodoPagoId { get; set; }
+        public string Nombre { get; set; } = null!;
+        public bool Activo { get; set; } = true;
+    }
+}
